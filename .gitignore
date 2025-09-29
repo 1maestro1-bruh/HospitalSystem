@@ -1,0 +1,9 @@
+# Compiled class files
+/out/
+
+# IDEA project files
+.idea/
+*.iml
+
+# Log files
+*.log
